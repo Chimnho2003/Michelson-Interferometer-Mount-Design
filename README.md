@@ -50,6 +50,7 @@ Fewer optics also mean fewer mounts to make and fewer optics to align.
 
 ## Mount design
 
+- **More adjustment:** the existing interferometer mounts adjust only the pitch angle. The new ones use pitch/yaw stages, so both angles can be adjusted.
 - **Adjustable optics:** the beam bender and the beam splitter sit on rotation stages, and each interferometer sits on a pitch/yaw stage, so each optic can be aligned after assembly.
 - **Two-plate brackets:** each bracket has a frame plate, which bolts to the frame, and a stage plate, which carries the adjustment stage.
 - **Several bolt positions:** each frame plate has a row of seven counterbored holes.
@@ -77,18 +78,23 @@ Click a part name to open it in the GitHub 3D viewer. All dimensions are in mill
 ¹ Adapted from an existing holder plate in the lab. It is usable but not yet optimised.<br>
 ² Parts 10 and 12 have the same geometry by design.
 
-The commercial parts (laser head, optics, photodetectors, adjustment stages) and the wafer stage assembly are not my designs. They appear in the figures for context, and their models are not included.
+The commercial parts (Keysight 5517D laser head, Keysight 10780F photodetectors, optics, adjustment stages) and the wafer stage assembly are not my designs. They appear in the figures for context, and their models are not included.
 
 ## Repository structure
 
 ```text
 README.md
+LICENSE
 stl/                  13 mounting parts, binary STL, unit: mm
 docs/images/          beam path figure (SVG and PNG), assembly views, photo
 docs/images/parts/    preview image of each part
 ```
 
 STL files open in the GitHub viewer, Autodesk Fusion or any 3D-printing slicer. STL stores no unit, so choose millimetres when you import a file.
+
+## Licence
+
+[MIT License](LICENSE). It covers my 13 mounting parts, the figures and the text, not the commercial products shown in the figures.
 
 ## Author
 
